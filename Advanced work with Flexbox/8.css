@@ -1,0 +1,16 @@
+.parent{
+    display: flex;
+    width: 100%;
+    height: auto;
+    border: 1px solid red;
+}
+.child{
+    flex-grow: 1;
+    height: 500px;
+    border: 1px solid green;
+}
+.child1{
+    flex-grow: 3;
+    height: 500px;
+    border: 1px solid green;
+}
