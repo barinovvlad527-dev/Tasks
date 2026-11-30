@@ -10,11 +10,35 @@
 }
 
 .elem1 {
-	width: 100px;
+	flex-grow: 1;
 }
 .elem2 {
-	flex-grow: 100px;
+	flex-grow: 1;
 }
 .elem3 {
-	width: 100px;
+	flex-grow: 1;
+}
+.elem4 {
+	flex-grow: 1;
+}
+.elem5 {
+	flex-grow: 1;
+}
+.elem6 {
+	flex-grow: 1;
+}
+.elem7 {
+	flex-grow: 1;
+}
+.elem8 {
+	flex-grow: 1;
+}
+.elem9 {
+	flex-grow: 1;
+}
+.elem10 {
+	flex-grow: 1;
+}
+.elem12 {
+	flex-grow: 1;
 }
