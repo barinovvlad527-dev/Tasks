@@ -1,0 +1,31 @@
+.parent{
+    display: flex;
+    width: 700px;
+    height: auto;
+    border: 1px solid red;
+}
+.child{
+    width: 200px;
+    height: 500px;
+    border: 1px solid green;
+}
+
+.parent1 {
+	display: flex;
+	width: 200px;
+	height: 200px;
+	border: 1px solid red;
+}
+.child1 {
+	height: 50px;
+	border: 1px solid green;
+}
+.elem1 {
+	width: 100px;
+}
+.elem2 {
+	width: 100px;
+}
+.elem3 {
+	width: 100px;
+}
