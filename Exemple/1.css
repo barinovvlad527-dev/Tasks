@@ -1,0 +1,100 @@
+.container1 {
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-left: auto;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+header {
+    margin-left: 100px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+nav {
+    margin-left: auto;
+}
+
+h1 {
+    margin-right: auto;
+}
+
+.line {
+    width: auto;
+    height: 1px;
+    margin-left: 10px;
+    margin-right: 10px;
+    background-color: rgb(138, 138, 138);
+}
+
+
+.menu {
+    justify-content: center;
+    display: flex;
+    width: auto;
+    height: auto;
+    box-shadow: 0px 1px 5px -5px black;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+#wrapper {
+    margin-top: 30px;
+    width: auto;
+    border: 1px solid black;
+}
+
+
+#container {
+    display: flex;
+}
+
+#sidebar {
+    width: 200px;
+    height: 700px;
+    padding: 20px;
+    border: 1px solid black;
+}
+
+#content {
+    width: 1000px;
+    margin-right: 20px;
+    padding: 20px;
+    border: 1px solid black;
+}
+
+#footer {
+    height: 200px;
+    padding: 20px;
+    border: 1px solid black;
+}
+
+.card_container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px
+}
+
+.card-title {
+    font-size: 14px;
+    color: rgb(138, 138, 138);
+}
+
+.stars {
+    color: rgb(255, 153, 0)
+}
+
+
+.card {
+    width: 270px;
+}
+
+.new_price {
+    font-size: 19px;
+}
