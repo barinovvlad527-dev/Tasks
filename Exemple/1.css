@@ -1,3 +1,7 @@
+body {
+    background-color: rgb(240, 240, 240);
+}
+
 .container1 {
     max-width: 1200px;
     margin: 0 auto;
@@ -10,7 +14,6 @@
 
 
 header {
-    margin-left: 100px;
     display: flex;
     justify-content: flex-end;
 }
@@ -19,9 +22,10 @@ nav {
     margin-left: auto;
 }
 
-h1 {
-    margin-right: auto;
+.nav-link {
+    color: black;
 }
+
 
 .line {
     width: auto;
@@ -33,6 +37,9 @@ h1 {
 
 
 .menu {
+    flex-wrap: wrap;
+    margin-top: 15px;
+    background-color: white;
     justify-content: center;
     display: flex;
     width: auto;
@@ -47,32 +54,33 @@ h1 {
 #wrapper {
     margin-top: 30px;
     width: auto;
-    border: 1px solid black;
+
 }
 
 
 #container {
     display: flex;
+
 }
 
 #sidebar {
     width: 200px;
-    height: 700px;
+    height: 1677px auto;
     padding: 20px;
-    border: 1px solid black;
+    background-color: white;
 }
 
 #content {
     width: 1000px;
     margin-right: 20px;
     padding: 20px;
-    border: 1px solid black;
+    background-color: white;
 }
 
 #footer {
     height: 200px;
     padding: 20px;
-    border: 1px solid black;
+
 }
 
 .card_container {
@@ -90,9 +98,14 @@ h1 {
     color: rgb(255, 153, 0)
 }
 
-
 .card {
-    width: 270px;
+    transition: transform 100ms linear;
+
+}
+
+.card:hover {
+    transform: translate(0px, -10px);
+    box-shadow: 0px 5px 10px -5px black;
 }
 
 .new_price {
@@ -116,4 +129,82 @@ h1 {
     height: 30px;
     background-color: rgb(138, 138, 138);
     color: rgb(0, 0, 0);
+}
+
+.red {
+    width: 50px;
+    height: 30px;
+    position: absolute;
+    margin-left: 235px;
+    padding: 5px;
+    z-index: 1;
+    background-color: rgb(255, 0, 0);
+}
+
+.p_red {
+    color: white;
+}
+
+#footer {
+    display: flex;
+    justify-content: space-between;
+}
+
+.p_footer {
+    color: rgb(138, 138, 138)
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+}
+
+.p_footer {
+    color: rgb(138, 138, 138);
+
+}
+
+.p_footer:hover {
+    color: blue;
+}
+
+.foot {
+    display: flex;
+    justify-content: center;
+}
+
+.parent {
+    display: flex;
+    width: 90%;
+    margin: 50px auto;
+}
+
+.child {
+    box-sizing: border-box;
+    padding: 20px;
+    border: 1px solid green;
+}
+
+@media (min-width:300px) and (max-width: 425px) {
+    .menu {
+        flex-direction: column;
+    }
+
+    .nav-item {
+        margin-bottom: 10px;
+    }
+
+    header {
+        display: flex;
+        flex-direction: column;
+    }
+
+    h1 {
+        justify-content: center;
+    }
+
+    .menu {
+        flex-direction: column;
+    }
+
 }
