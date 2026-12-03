@@ -37,6 +37,7 @@ nav {
 
 
 .menu {
+    flex-wrap: wrap;
     margin-top: 15px;
     background-color: white;
     justify-content: center;
@@ -53,26 +54,27 @@ nav {
 #wrapper {
     margin-top: 30px;
     width: auto;
-    border: 1px solid black;
+
 }
 
 
 #container {
     display: flex;
+
 }
 
 #sidebar {
     width: 200px;
-    height: 700px;
+    height: 1677px auto;
     padding: 20px;
-
+    background-color: white;
 }
 
 #content {
     width: 1000px;
     margin-right: 20px;
     padding: 20px;
-
+    background-color: white;
 }
 
 #footer {
@@ -96,9 +98,12 @@ nav {
     color: rgb(255, 153, 0)
 }
 
-
 .card {
-    width: 270px;
+    transition: transform 100ms linear;
+}
+
+.card:hover {
+    transform: translate(0px, -10px);
 }
 
 .new_price {
@@ -120,7 +125,7 @@ nav {
 .input2 {
     width: 70px;
     height: 30px;
-
+    background-color: rgb(138, 138, 138);
     color: rgb(0, 0, 0);
 }
 
@@ -157,7 +162,47 @@ footer {
 
 }
 
+.p_footer:hover {
+    color: blue;
+}
+
 .foot {
     display: flex;
     justify-content: center;
+}
+
+.parent {
+    display: flex;
+    width: 90%;
+    margin: 50px auto;
+}
+
+.child {
+    box-sizing: border-box;
+    padding: 20px;
+    border: 1px solid green;
+}
+
+@media (min-width:300px) and (max-width: 425px) {
+    .menu {
+        flex-direction: column;
+    }
+
+    .nav-item {
+        margin-bottom: 10px;
+    }
+
+    header {
+        display: flex;
+        flex-direction: column;
+    }
+
+    h1 {
+        justify-content: center;
+    }
+
+    .menu {
+        flex-direction: column;
+    }
+
 }
